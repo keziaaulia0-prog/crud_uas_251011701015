@@ -1,0 +1,23 @@
+CARA PASANG (project: crud_uas_251011701015)
+============================================
+1. Ekstrak zip ini, lalu COPY-PASTE folder app, database, resources, routes
+   ke root project crud_uas_251011701015 (pilih "Replace / Timpa" jika ditanya).
+
+2. Edit file .env:
+     DB_CONNECTION=mysql
+     DB_HOST=127.0.0.1
+     DB_PORT=3306
+     DB_DATABASE=db_uas_251011701015
+     DB_USERNAME=root
+     DB_PASSWORD=
+     SESSION_DRIVER=file      (opsional, agar tidak butuh tabel sessions)
+   Lalu buat database kosong db_uas_251011701015 di phpMyAdmin / HeidiSQL.
+
+3. Jalankan di terminal (di dalam folder project):
+     composer require barryvdh/laravel-dompdf
+     php artisan migrate --seed
+     php artisan storage:link
+     php artisan serve
+
+4. Buka http://127.0.0.1:8000
+   Login admin:  username = admin   |   password = admin123

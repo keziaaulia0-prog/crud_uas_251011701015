@@ -1,0 +1,127 @@
+/* ===== Font lokal (tanpa Google Fonts / CDN) ===== */
+@font-face { font-family: 'Playfair Display'; font-weight: 500; font-style: normal; font-display: swap;
+             src: url('../vendor/fonts/playfair-display-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display'; font-weight: 700; font-style: normal; font-display: swap;
+             src: url('../vendor/fonts/playfair-display-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Karla'; font-weight: 400; font-style: normal; font-display: swap;
+             src: url('../vendor/fonts/karla-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Karla'; font-weight: 500; font-style: normal; font-display: swap;
+             src: url('../vendor/fonts/karla-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Karla'; font-weight: 700; font-style: normal; font-display: swap;
+             src: url('../vendor/fonts/karla-latin-700-normal.woff2') format('woff2'); }
+
+:root { --oren: #f6a623; --oren-gelap: #dd931a; --gelap: #2b2b2b; }
+
+html { scroll-behavior: smooth; }
+body { font-family: 'Karla', sans-serif; color: #333; background: #fff; }
+.serif { font-family: 'Playfair Display', serif; }
+.judul { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.8rem; }
+
+/* ===== Top bar & menu (melayang di atas hero / banner) ===== */
+.topbar { color: #e6e6e6; font-size: .8rem; padding: .7rem 0; position: absolute; top: 0; left: 0; right: 0; z-index: 20; }
+.topbar a { color: inherit; text-decoration: none; }
+.topbar .logo { text-align: center; line-height: 1; }
+.topbar .logo a { color: #fff; }
+.topbar .logo .huruf { font-family: 'Playfair Display', serif; font-size: 2.2rem; font-weight: 700; color: #fff; }
+.topbar .logo small { display: block; letter-spacing: 2px; font-size: .6rem; }
+
+.menu-bar { position: absolute; top: 88px; left: 50%; transform: translateX(-50%); width: min(1000px, 92%); z-index: 20; background: rgba(40,40,40,.88); }
+.menu-bar .nav-link { color: #fff; font-size: .72rem; font-weight: 700; letter-spacing: 1px; padding: .9rem 1rem; }
+.menu-bar .nav-link:hover, .menu-bar .nav-link.active { color: var(--oren); }
+.btn-cari { background: var(--oren); color: #fff; border: 0; border-radius: 0; width: 46px; align-self: stretch; }
+.btn-cari:hover { background: var(--oren-gelap); color: #fff; }
+
+/* ===== Hero (halaman depan) ===== */
+.hero-slide { min-height: 540px; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff;
+              background-size: cover; background-position: center; position: relative; }
+.hero-slide::before { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,.45); }
+.hero-slide > div { position: relative; padding-top: 80px; }
+.hero-slide h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 500; }
+.s1 { background-image: linear-gradient(135deg, #5b4a3a, #8a6f55 45%, #3b3a45); }
+.s2 { background-image: linear-gradient(135deg, #2f3e46, #52796f 55%, #354f52); }
+.s3 { background-image: linear-gradient(135deg, #3d2c4a, #7a5c8f 55%, #2b2b3d); }
+.s1.foto { background-image: url('../images/kamar/presidential-room.jpg'); }
+.s2.foto { background-image: url('../images/kamar/superior-room.jpg'); }
+.s3.foto { background-image: url('../images/kamar/family-room.jpg'); }
+.btn-book { background: var(--oren); color: #fff; font-weight: 700; letter-spacing: 1px; border-radius: 0; padding: .65rem 1.8rem; font-size: .85rem; }
+.btn-book:hover { background: var(--oren-gelap); color: #fff; }
+.carousel-control-prev, .carousel-control-next { width: 36px; height: 36px; top: 50%; margin: 0 14px; background: var(--oren); opacity: 1; }
+.carousel-control-prev-icon, .carousel-control-next-icon { width: 1rem; height: 1rem; }
+
+/* ===== Banner halaman dalam ===== */
+.page-banner { background: linear-gradient(135deg, #2b2b2b, #4a4036 60%, #2b2b2b); color: #fff; padding: 190px 0 56px; text-align: center; }
+/* Foto latar banner tiap halaman (lapisan gelap supaya tulisan tetap terbaca) */
+.page-banner { background-size: cover; background-position: center; }
+.banner-kamar     { background-image: linear-gradient(rgba(20,16,12,.62), rgba(20,16,12,.72)), url('../images/kamar/deluxe-room.jpg'); }
+.banner-fasilitas { background-image: linear-gradient(rgba(20,16,12,.62), rgba(20,16,12,.72)), url('../images/kamar/executive-room.jpg'); }
+.banner-kontak    { background-image: linear-gradient(rgba(20,16,12,.62), rgba(20,16,12,.72)), url('../images/kamar/presidential-room.jpg'); }
+.page-banner h1, .page-banner .crumb { text-shadow: 0 2px 8px rgba(0,0,0,.45); }
+.page-banner h1 { font-family: 'Playfair Display', serif; font-weight: 700; font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: .4rem; }
+.crumb { font-size: .85rem; color: #d6d6d6; }
+.crumb a { color: var(--oren); text-decoration: none; }
+.crumb span { margin: 0 .35rem; }
+
+/* ===== Ringkasan ===== */
+.ringkasan { background: var(--gelap); color: #fff; }
+.ringkasan .angka { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700; color: var(--oren); }
+.ringkasan small { color: #cfcfcf; letter-spacing: 1px; }
+
+/* ===== Kartu kamar ===== */
+.room { background: #fff; border: 1px solid #e6e6e6; box-shadow: 0 2px 8px rgba(0,0,0,.06); height: 100%; transition: .25s; }
+.room:hover { transform: translateY(-5px); box-shadow: 0 10px 24px rgba(0,0,0,.14); }
+.room .foto { position: relative; height: 200px; background: linear-gradient(135deg, #d9d4cc, #bdb5a8); overflow: hidden; }
+.room .foto img { width: 100%; height: 100%; object-fit: cover; }
+.room .foto .ph { height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3.5rem; color: #8f877a; }
+.harga { position: absolute; top: 0; right: 0; background: var(--oren); color: #fff; font-size: .75rem; font-weight: 700; padding: .25rem .6rem; }
+.status { position: absolute; bottom: 8px; left: 8px; font-size: .65rem; }
+.room h6 { font-family: 'Playfair Display', serif; font-weight: 700; margin: .7rem 0 .2rem; }
+.bintang { color: var(--oren); font-size: .7rem; letter-spacing: 2px; }
+.info { font-size: .72rem; color: #666; }
+.btn-more { background: var(--oren); color: #fff; font-size: .62rem; font-weight: 700; letter-spacing: 1px; border-radius: 0; padding: .3rem .7rem; }
+.btn-more:hover { background: var(--oren-gelap); color: #fff; }
+
+/* ===== Filter kamar ===== */
+.filter-box { background: #fff; border: 1px solid #e6e6e6; box-shadow: 0 2px 8px rgba(0,0,0,.05); padding: 1rem; }
+
+/* ===== Fasilitas ===== */
+.fitur i { font-size: 2rem; color: var(--oren); }
+.fas-card { background: #f4ede1; border: 1px solid #e3d6bf; padding: 1.4rem; height: 100%; transition: .25s; }
+.fas-card:hover { box-shadow: 0 10px 24px rgba(0,0,0,.12); transform: translateY(-4px); }
+.fas-card .ikon { width: 54px; height: 54px; border-radius: 50%; background: var(--oren); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; }
+.fas-card .pil { display: inline-block; font-size: .7rem; background: #fff; border: 1px solid #e0d3bb; padding: .15rem .55rem; margin: .15rem .15rem 0 0; color: #555; text-decoration: none; }
+.fas-card .pil:hover { background: var(--oren); border-color: var(--oren); color: #fff; }
+
+/* ===== Detail kamar ===== */
+.foto-utama { width: 100%; height: 420px; object-fit: cover; border-radius: .25rem; }
+.foto-ph { width: 100%; height: 420px; background: linear-gradient(135deg, #d9d4cc, #bdb5a8); color: #8f877a;
+           display: flex; align-items: center; justify-content: center; font-size: 6rem; border-radius: .25rem; }
+.harga-besar { color: var(--oren); font-size: 1.9rem; font-weight: 700; }
+.card-pesan { position: sticky; top: 20px; border: 0; box-shadow: 0 4px 18px rgba(0,0,0,.1); border-radius: 0; }
+.kotak-info { background: #fff; border: 1px solid #e6e6e6; padding: 1rem; height: 100%; }
+.mini { background: #fff; border: 1px solid #e6e6e6; text-decoration: none; color: inherit; display: block; height: 100%; transition: .2s; }
+.mini:hover { box-shadow: 0 8px 20px rgba(0,0,0,.12); transform: translateY(-4px); color: inherit; }
+.mini .foto { height: 130px; background: linear-gradient(135deg, #d9d4cc, #bdb5a8); position: relative; }
+.mini .foto img { width: 100%; height: 100%; object-fit: cover; }
+.mini .tag { position: absolute; top: 0; right: 0; background: var(--oren); color: #fff; font-size: .7rem; font-weight: 700; padding: .2rem .5rem; }
+
+/* ===== Kontak ===== */
+.kontak-card { background: #f4ede1; border: 1px solid #e3d6bf; padding: 1.6rem; text-align: center; height: 100%; }
+.kontak-card i { font-size: 2rem; color: var(--oren); }
+
+/* ===== Ajakan & footer ===== */
+.cta { background: linear-gradient(135deg, #3a3a3a, #5a4a38); color: #fff; }
+footer.footer-hotel { background: var(--gelap); color: #cfcfcf; }
+footer.footer-hotel a { color: #cfcfcf; text-decoration: none; }
+footer.footer-hotel a:hover { color: var(--oren); }
+footer.footer-hotel h6 { color: #fff; font-family: 'Playfair Display', serif; }
+
+/* ===== Halaman login ===== */
+.login-page { min-height: 100vh; display: flex; align-items: center; justify-content: center;
+              background: linear-gradient(rgba(15,23,42,.55), rgba(15,23,42,.65)), url('../images/hero.jpg') center / cover no-repeat fixed; }
+.login-card { width: 100%; max-width: 400px; border: 0; border-radius: 1rem; background: rgba(255,255,255,.92);
+              -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 10px 40px rgba(0,0,0,.35); }
+
+@media (max-width: 767px) {
+    .menu-bar { top: 80px; }
+    .page-banner { padding-top: 170px; }
+}
