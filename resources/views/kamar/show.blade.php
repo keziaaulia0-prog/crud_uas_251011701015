@@ -67,15 +67,7 @@
 
         <div class="card">
             <div class="card-body d-grid gap-2">
-                <a href="{{ route('kamar.edit', $kamar) }}" class="btn btn-success"><i class="bi bi-pencil-square"></i> Edit Data</a>
                 <a href="{{ route('kamar.pdf.detail', $kamar) }}" target="_blank" class="btn btn-danger"><i class="bi bi-file-earmark-pdf"></i> Cetak PDF</a>
-                <a href="{{ route('kamar.detail', $kamar) }}" target="_blank" class="btn btn-outline-secondary"><i class="bi bi-globe"></i> Lihat di Website</a>
-                <form action="{{ route('kamar.destroy', $kamar) }}" method="POST" class="d-grid"
-                      data-konfirmasi="Yakin ingin menghapus data {{ $kamar->tipe_kamar }}?">
-                    @csrf
-                    @method('DELETE')
-                    <button class="btn btn-outline-danger"><i class="bi bi-trash"></i> Hapus</button>
-                </form>
                 <a href="{{ route('kamar.index') }}" class="btn btn-light">Kembali</a>
             </div>
         </div>
